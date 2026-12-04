@@ -1,0 +1,34 @@
+# ZERO campus map  -  code,name,type,value
+# type  : ROOM | HALL | STAIR | EXIT
+# value : ROOM = people inside, EXIT = people per minute it can let out, others = 0
+# --- Ground floor corridors ---
+H1,Ground Corridor West,HALL,0
+H2,Ground Corridor Centre,HALL,0
+H3,Ground Corridor East,HALL,0
+# --- First floor corridors ---
+H4,First Floor Corridor West,HALL,0
+H5,First Floor Corridor Centre,HALL,0
+H6,First Floor Corridor East,HALL,0
+# --- Stairwells ---
+S1,Stairwell A (West),STAIR,0
+S2,Stairwell B (East),STAIR,0
+S3,Central Stairwell,STAIR,0
+# --- Ground floor rooms ---
+R101,Classroom CS-1,ROOM,45
+R102,Classroom CS-2,ROOM,40
+R103,Physics Lab,ROOM,28
+R104,Cafeteria,ROOM,90
+R105,Admin Office,ROOM,15
+R106,Library,ROOM,60
+# --- First floor rooms ---
+R201,Data Structures Lab,ROOM,32
+R202,COAL Lab,ROOM,30
+R203,Lecture Hall A,ROOM,120
+R204,Seminar Room,ROOM,25
+R205,Faculty Lounge,ROOM,12
+R206,Computer Centre,ROOM,50
+# --- Exits ---
+E1,Main Gate,EXIT,12
+E2,West Gate,EXIT,6
+E3,East Gate,EXIT,8
+E4,Rear Fire Exit,EXIT,4

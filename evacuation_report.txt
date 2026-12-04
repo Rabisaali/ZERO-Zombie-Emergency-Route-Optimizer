@@ -1,0 +1,91 @@
+==================== ZERO - EVACUATION REPORT ====================
+Run #1  origin R102  spread every 6 min  rescue teams/min 3
+People: 547   Saved: 404 (73%)   Lost: 143   Cut off: 0
+Duration: 30 min   Route recalculations: 2   Worst exit queue: 178 people
+
+--- Rooms, sorted by time taken to clear (longest first) ---
+Code  Room                       People  Saved  Lost  Cutoff  Sent@  Clear@  Route Reroute  Exit Outcome
+----------------------------------------------------------------------------------------------------------------------
+R201  Data Structures Lab            32      0    32       0      1      30      8       1  E4   Overrun
+R202  COAL Lab                       30     30     0       0      2      29      9       1  E4   Fully evacuated
+R205  Faculty Lounge                 12     12     0       0      3      22      6       0  E4   Fully evacuated
+R206  Computer Centre                50     50     0       0      1      19      7       0  E4   Fully evacuated
+R203  Lecture Hall A                120     74    46       0      0      18      8       0  E1   Partial: 74 saved
+R204  Seminar Room                   25      0    25       0      2      18      9       0  E1   Overrun
+R105  Admin Office                   15     15     0       0      3      12      3       0  E3   Fully evacuated
+R103  Physics Lab                    28     28     0       0      2      11      4       0  E1   Fully evacuated
+R101  Classroom CS-1                 45     45     0       0      1      10      3       0  E2   Fully evacuated
+R106  Library                        60     60     0       0      0      10      4       0  E3   Fully evacuated
+R104  Cafeteria                      90     90     0       0      0       9      3       0  E1   Fully evacuated
+R102  Classroom CS-2                 40      0    40       0      -       0      -       0  -    Overrun before rescue
+
+--- Exits, sorted by congestion (largest queue first) ---
+Code  Exit                       Cap/min   Through  Peak queue  Status
+------------------------------------------------------------------------------
+E1    Main Gate                       12       192         178  Overrun at minute 18
+E4    Rear Fire Exit                   4        92          76  Overrun at minute 30
+E3    East Gate                        8        75          60  Overrun at minute 24
+E2    West Gate                        6        45          45  Overrun at minute 12
+
+--- Fastest routes (shortest first) ---
+  R101 Classroom CS-1 -> E2 in 3 min
+  R104 Cafeteria -> E1 in 3 min
+  R105 Admin Office -> E3 in 3 min
+  R103 Physics Lab -> E1 in 4 min
+  R106 Library -> E3 in 4 min
+
+--- Timeline ---
+  Min 0: OUTBREAK begins at Classroom CS-2.
+  Min 0: 40 people overrun at Classroom CS-2.
+  Min 0: Team sent to Lecture Hall A (120 people, urgency 245) -> Main Gate, 8 min.
+  Min 0: Team sent to Cafeteria (90 people, urgency 195) -> Main Gate, 3 min.
+  Min 0: Team sent to Library (60 people, urgency 130) -> East Gate, 4 min.
+  Min 1: Team sent to Classroom CS-1 (45 people, urgency 110) -> West Gate, 3 min.
+  Min 1: Team sent to Computer Centre (50 people, urgency 100) -> Rear Fire Exit, 7 min.
+  Min 1: Team sent to Data Structures Lab (32 people, urgency 74) -> West Gate, 8 min.
+  Min 2: Team sent to Physics Lab (28 people, urgency 71) -> Main Gate, 4 min.
+  Min 2: Team sent to COAL Lab (30 people, urgency 70) -> West Gate, 9 min.
+  Min 2: Team sent to Seminar Room (25 people, urgency 55) -> Main Gate, 9 min.
+  Min 3: Team sent to Admin Office (15 people, urgency 40) -> East Gate, 3 min.
+  Min 3: Team sent to Faculty Lounge (12 people, urgency 24) -> Rear Fire Exit, 6 min.
+  Min 6: Outbreak reaches Ground Corridor West.
+  Min 6: Route for Data Structures Lab group recalculated at Stairwell A (West) -> Rear Fire Exit.
+  Min 6: Route for COAL Lab group recalculated at First Floor Corridor West -> Rear Fire Exit.
+  Min 9: Cafeteria fully evacuated (90 people).
+  Min 10: Classroom CS-1 fully evacuated (45 people).
+  Min 10: Library fully evacuated (60 people).
+  Min 11: Physics Lab fully evacuated (28 people).
+  Min 12: Outbreak reaches Ground Corridor Centre.
+  Min 12: Outbreak reaches Stairwell A (West).
+  Min 12: Outbreak reaches Classroom CS-1.
+  Min 12: Outbreak reaches West Gate.
+  Min 12: EXIT West Gate overrun!
+  Min 12: Admin Office fully evacuated (15 people).
+  Min 18: Outbreak reaches Ground Corridor East.
+  Min 18: Outbreak reaches Central Stairwell.
+  Min 18: Outbreak reaches Physics Lab.
+  Min 18: Outbreak reaches Cafeteria.
+  Min 18: Outbreak reaches Main Gate.
+  Min 18: Outbreak reaches First Floor Corridor West.
+  Min 18: EXIT Main Gate overrun! 71 people in its queue were lost.
+  Min 19: Computer Centre fully evacuated (50 people).
+  Min 22: Faculty Lounge fully evacuated (12 people).
+  Min 24: Outbreak reaches Stairwell B (East).
+  Min 24: Outbreak reaches Admin Office.
+  Min 24: Outbreak reaches Library.
+  Min 24: Outbreak reaches East Gate.
+  Min 24: Outbreak reaches First Floor Corridor Centre.
+  Min 24: Outbreak reaches Data Structures Lab.
+  Min 24: Outbreak reaches COAL Lab.
+  Min 24: EXIT East Gate overrun!
+  Min 29: COAL Lab fully evacuated (30 people).
+  Min 30: Outbreak reaches First Floor Corridor East.
+  Min 30: Outbreak reaches Lecture Hall A.
+  Min 30: Outbreak reaches Seminar Room.
+  Min 30: Outbreak reaches Rear Fire Exit.
+  Min 30: EXIT Rear Fire Exit overrun! 32 people in its queue were lost.
+
+--- Comparison with all runs this session ---
+Run  Origin    Spread  Teams  People  Saved  Lost  Cutoff  Saved%  Mins Reroutes   PeakQ
+----------------------------------------------------------------------------------------
+1    R102           6      3     547    404   143       0      73    30        2     178

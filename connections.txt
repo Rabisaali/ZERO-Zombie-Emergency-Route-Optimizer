@@ -1,0 +1,33 @@
+# ZERO corridors  -  from,to,minutes   (every line works in both directions)
+# --- ground floor spine ---
+H1,H2,3
+H2,H3,3
+# --- first floor spine ---
+H4,H5,3
+H5,H6,3
+# --- stairwells ---
+H1,S1,2
+S1,H4,3
+H3,S2,2
+S2,H6,3
+H2,S3,2
+S3,H5,3
+# --- ground floor rooms ---
+R101,H1,1
+R102,H1,2
+R103,H2,2
+R104,H2,1
+R105,H3,1
+R106,H3,2
+# --- first floor rooms ---
+R201,H4,1
+R202,H4,2
+R203,H5,1
+R204,H5,2
+R205,H6,1
+R206,H6,2
+# --- exits ---
+E1,H2,2
+E2,H1,2
+E3,H3,2
+E4,S2,2

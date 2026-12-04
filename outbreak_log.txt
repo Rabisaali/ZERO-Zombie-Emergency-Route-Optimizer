@@ -1,0 +1,25 @@
+# ZERO outbreak log - run 1
+# minute,code,name,type,note
+0,R102,Classroom CS-2,ROOM,Outbreak starts here
+6,H1,Ground Corridor West,HALL,Spread from R102
+12,H2,Ground Corridor Centre,HALL,Spread from H1
+12,S1,Stairwell A (West),STAIR,Spread from H1
+12,R101,Classroom CS-1,ROOM,Spread from H1
+12,E2,West Gate,EXIT,Spread from H1
+18,H3,Ground Corridor East,HALL,Spread from H2
+18,S3,Central Stairwell,STAIR,Spread from H2
+18,R103,Physics Lab,ROOM,Spread from H2
+18,R104,Cafeteria,ROOM,Spread from H2
+18,E1,Main Gate,EXIT,Spread from H2
+18,H4,First Floor Corridor West,HALL,Spread from S1
+24,S2,Stairwell B (East),STAIR,Spread from H3
+24,R105,Admin Office,ROOM,Spread from H3
+24,R106,Library,ROOM,Spread from H3
+24,E3,East Gate,EXIT,Spread from H3
+24,H5,First Floor Corridor Centre,HALL,Spread from H4
+24,R201,Data Structures Lab,ROOM,Spread from H4
+24,R202,COAL Lab,ROOM,Spread from H4
+30,H6,First Floor Corridor East,HALL,Spread from H5
+30,R203,Lecture Hall A,ROOM,Spread from H5
+30,R204,Seminar Room,ROOM,Spread from H5
+30,E4,Rear Fire Exit,EXIT,Spread from S2
